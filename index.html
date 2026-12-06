@@ -44,4 +44,8 @@ function removeCart(id){cart=cart.filter(x=>x.id!==id);render();openDrawer('cart
 function checkout(){localStorage.setItem("maaMeldiCart",JSON.stringify(cart));window.location.href="checkout.html";}
 function showProduct(id){let p=products.find(x=>x.id===id);$('modalImg').src=p.img;$('modalImg').alt=p.name;$('modalCat').textContent=p.cat;$('modalName').textContent=p.name;$('modalPrice').textContent=money(p.price)+' · sample price';$('modalDesc').textContent=p.desc;$('modalAdd').onclick=()=>{addCart(id);closeModal()};$('productModal').classList.add('open')}function closeModal(){$('productModal').classList.remove('open')}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2600)}$('year').textContent=new Date().getFullYear();render();
-</script></body></html>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./supabase-config.js"></script>
+</body>
+</html>
