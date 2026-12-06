@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100e">
+<title>Checkout | Maa Meldi Jewellers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#11100e;--panel:#191714;--cream:#f5f0e7;--muted:#b7ad9c;--gold:#c7a66a;--line:#393329}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:var(--gold);text-decoration:none}.top{border-bottom:1px solid var(--line);padding:18px 5%;display:flex;justify-content:space-between;align-items:center}.brand{font:600 27px 'Cormorant Garamond';color:var(--gold)}.brand small{display:block;text-align:center;font:9px 'DM Sans';letter-spacing:.3em;color:var(--muted)}.wrap{max-width:1120px;margin:42px auto;padding:0 22px}.eyebrow{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}h1,h2,h3{font-family:'Cormorant Garamond';font-weight:500}h1{font-size:48px;margin:8px 0 30px}.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:26px}.panel{background:var(--panel);border:1px solid var(--line);padding:26px;margin-bottom:18px}.panel h2{font-size:30px;margin:0 0 20px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field.full{grid-column:1/-1}label{display:block;font-size:11px;color:var(--muted);margin-bottom:7px}input,textarea,select{width:100%;padding:13px;background:#11100e;border:1px solid var(--line);color:var(--cream);border-radius:0;font:13px 'DM Sans'}textarea{min-height:88px;resize:vertical}.choices{display:grid;gap:12px}.choice{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);padding:16px;cursor:pointer}.choice:has(input:checked){border-color:var(--gold);background:#211d16}.choice input{width:auto;margin-top:3px;accent-color:var(--gold)}.choice b{font-size:13px}.choice small{display:block;color:var(--muted);font-size:11px;margin-top:5px;line-height:1.6}.summary-row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.summary-row span:last-child{text-align:right}.total{font-size:17px;font-weight:700;color:var(--gold);border:0}.items{max-height:250px;overflow:auto}.item{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.muted{color:var(--muted);font-size:11px;line-height:1.7}.btn{width:100%;padding:15px;background:var(--gold);border:1px solid var(--gold);color:#17130c;text-transform:uppercase;letter-spacing:.14em;font-size:10px;font-weight:700;cursor:pointer;margin-top:18px}.btn:disabled{opacity:.45;cursor:not-allowed}.status{display:none;padding:13px;margin-top:14px;border:1px solid var(--gold);color:var(--cream);font-size:12px;line-height:1.6}.status.show{display:block}.back{font-size:11px;letter-spacing:.1em;text-transform:uppercase}.secure{display:flex;gap:9px;align-items:center;color:var(--muted);font-size:10px;margin-top:16px}.footer{border-top:1px solid var(--line);padding:24px 5%;text-align:center;color:var(--muted);font-size:10px}@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{margin:25px auto}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}h1{font-size:40px}.panel{padding:19px}}
+</style>
+</head>
+<body>
+<header class="top"><a href="index.html" class="brand">MAA MELDI JEWELLERS<small>GOLD · SILVER · TRUST</small></a><a class="back" href="index.html">← Continue shopping</a></header>
+<main class="wrap">
+<div class="eyebrow">Your order · Secure checkout</div><h1>Complete your purchase.</h1>
+<div class="layout">
+<div>
+<form id="checkoutForm">
+<section class="panel"><h2>Contact & delivery details</h2>
+<div class="fields">
+<div class="field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required placeholder="Your full name"></div>
+<div class="field"><label for="phone">Mobile number *</label><input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" required placeholder="10-digit mobile number"></div>
+<div class="field full"><label for="email">Email address (optional)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field full"><label for="address">Full delivery address *</label><textarea id="address" name="address" required placeholder="House / flat, street, area"></textarea></div>
+<div class="field"><label for="city">City *</label><input id="city" name="city" required placeholder="City"></div>
+<div class="field"><label for="pincode">PIN code *</label><input id="pincode" name="pincode" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required placeholder="6-digit PIN code"></div>
+<div class="field full"><label for="store">Preferred store / order assistance</label><select id="store" name="store"><option value="Botad">Maa Meldi Jewellers – Botad</option><option value="Dhandhalpur">Maa Meldi Jewellers – Dhandhalpur</option></select></div>
+<div class="field full"><label for="notes">Order notes (optional)</label><textarea id="notes" name="notes" placeholder="Any special instructions"></textarea></div>
+</div></section>
+<section class="panel"><h2>Choose payment method</h2><div class="choices">
+<label class="choice"><input type="radio" name="payment" value="razorpay" checked><span><b>Pay Online with Razorpay</b><small>Cards, UPI, net banking and other methods supported by your Razorpay account.</small></span></label>
+<label class="choice"><input type="radio" name="payment" value="upi"><span><b>Direct UPI Payment</b><small>Pay directly using your verified UPI ID. Payment details will appear once the store's UPI ID is configured.</small></span></label>
+</div><p class="muted">Your order will only be confirmed after payment is successfully verified by the store.</p>
+<button class="btn" type="submit" id="payButton">Continue to secure payment</button><div class="status" id="status" role="status"></div>
+<div class="secure">♢ Payment integration · Your payment credentials are not stored on this website.</div>
+</section>
+</form>
+</div>
+<aside><section class="panel"><h2>Order summary</h2><div class="items" id="items"></div><div class="summary-row"><span>Subtotal</span><span id="subtotal">₹0</span></div><div class="summary-row"><span>Delivery</span><span>To be confirmed</span></div><div class="summary-row total"><span>Estimated total</span><span id="total">₹0</span></div><p class="muted">The catalogue currently contains sample products and indicative prices. Confirm product availability, weight, purity, making charges, taxes and final amount with Maa Meldi Jewellers before payment.</p></section>
+<section class="panel"><h2>Need help?</h2><p class="muted">Botad: 01, Ananddham Complex, New Ramji Mandir, Soni Bazaar, Botad.</p><p class="muted">Dhandhalpur: Gandhi Chowk, Dhandhalpur, Surendranagar.</p><p><a href="https://wa.me/919824458508">WhatsApp +91 98244 58508</a><br><a href="https://wa.me/919904117043">WhatsApp +91 99041 17043</a></p></section></aside>
+</div>
+</main>
+<footer class="footer">© <span id="year"></span> Maa Meldi Jewellers · Gold · Silver · Trust</footer>
+<script>
+/* Configure only after the merchant account and secure server endpoints are ready.
+   Never put a Razorpay secret key in this public website. */
+const PAYMENT_CONFIG={razorpayKeyId:"",createOrderEndpoint:"/api/create-order",verifyPaymentEndpoint:"/api/verify-payment",upiId:""};
+const money=n=>"₹"+Number(n).toLocaleString("en-IN");let cart=[];
+try{cart=JSON.parse(localStorage.getItem("maaMeldiCart")||"[]")}catch(e){cart=[]}
+const products=[
+{id:1,name:"Aarohi Gold Necklace",price:58900},{id:2,name:"Noor Diamond Pendant",price:32500},{id:3,name:"Mira Silver Earrings",price:2450},{id:4,name:"Rajwada Bridal Set",price:125000},{id:5,name:"Kavya Gold Bangles",price:41200},{id:6,name:"Ira Diamond Studs",price:27900},{id:7,name:"Tara Silver Bracelet",price:1850},{id:8,name:"Meher Bridal Necklace",price:98500}
+];
+const rows=cart.map(x=>{const p=products.find(p=>p.id===Number(x.id));return p?{...p,qty:Math.max(1,Number(x.qty)||1)}:null}).filter(Boolean);
+const total=rows.reduce((s,p)=>s+p.price*p.qty,0);
+document.getElementById("items").innerHTML=rows.length?rows.map(p=>'<div class="item"><span>'+p.name+' × '+p.qty+'</span><b>'+money(p.price*p.qty)+'</b></div>').join(""):'<p class="muted">Your bag is empty. <a href="index.html">Return to the collection</a>.</p>';
+document.getElementById("subtotal").textContent=money(total);document.getElementById("total").textContent=money(total);document.getElementById("year").textContent=new Date().getFullYear();
+const form=document.getElementById("checkoutForm"),status=document.getElementById("status"),button=document.getElementById("payButton");
+form.addEventListener("submit",async e=>{
+ e.preventDefault();status.classList.remove("show");
+ if(!rows.length){status.textContent="Your bag is empty. Please add a product before checkout.";status.classList.add("show");return}
+ if(!form.reportValidity())return;
+ const data=Object.fromEntries(new FormData(form).entries());
+ const order={customer:data,items:rows.map(p=>({id:p.id,name:p.name,quantity:p.qty,unitPriceINR:p.price})),currency:"INR",amountINR:total};
+ if(data.payment==="razorpay"){
+   if(!PAYMENT_CONFIG.razorpayKeyId){status.textContent="Razorpay is selected, but online payments are not live yet. The store owner must add the Razorpay Key ID and connect a secure server endpoint to create and verify orders. No money has been collected.";status.classList.add("show");return}
+   status.textContent="Payment gateway setup needs a secure server endpoint to create and verify your order. Please contact the store to complete this purchase.";status.classList.add("show");return;
+ }
+ if(!PAYMENT_CONFIG.upiId){status.textContent="Direct UPI is selected, but the store's verified UPI ID has not been added yet. Please contact the store to confirm the correct payment ID. No money has been collected.";status.classList.add("show");return}
+ status.textContent="UPI payment setup is awaiting the store's verified payment configuration. Please contact the store before sending money.";status.classList.add("show");
+});
+</script>
+</body></html>
