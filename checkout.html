@@ -69,5 +69,7 @@ form.addEventListener("submit",async e=>{
  if(!PAYMENT_CONFIG.upiId){status.textContent="Direct UPI is selected, but the store's verified UPI ID has not been added yet. Please contact the store to confirm the correct payment ID. No money has been collected.";status.classList.add("show");return}
  status.textContent="UPI payment setup is awaiting the store's verified payment configuration. Please contact the store before sending money.";status.classList.add("show");
 });
-</script>
-</body></html>
+</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="./supabase-config.js"></script>
+</body>
+</html>
